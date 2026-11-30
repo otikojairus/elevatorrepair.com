@@ -60,8 +60,8 @@ export const SPECIALTY_PAGES = PAGES.filter((page) => page.kind === "specialty")
 export const PROVINCE_PAGES = PAGES.filter((page) => page.kind === "province");
 export const CITY_PAGES = PAGES.filter((page) => page.kind === "city");
 
-const PHONE_DISPLAY_DEFAULT = "1-888-892-0457";
-const PHONE_E164_DEFAULT = "+18888920457";
+const PHONE_DISPLAY_DEFAULT = "1-888-869-3715";
+const PHONE_E164_DEFAULT = "+18888693715";
 
 function isPlaceholderPhone(value?: string) {
   return !value || /x{2,}/i.test(value) || value.includes("XXX");

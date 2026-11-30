@@ -11,8 +11,8 @@ Call-first pSEO site for elevator repair across Canada. Built with Next.js (App 
 | Variable | Purpose |
 |----------|---------|
 | `NEXT_PUBLIC_SITE_URL` | Canonical site URL (default `https://elevatorrepair.com`) |
-| `NEXT_PUBLIC_PHONE_DISPLAY` | Phone shown in UI (default `1-888-892-0457`) |
-| `NEXT_PUBLIC_PHONE_E164` | `tel:` link format (default `+18888920457`) |
+| `NEXT_PUBLIC_PHONE_DISPLAY` | Phone shown in UI (default `1-888-869-3715`) |
+| `NEXT_PUBLIC_PHONE_E164` | `tel:` link format (default `+18888693715`) |
 
 Hero background photo: [Unsplash](https://unsplash.com/photos/skyscrapers-under-blue-sky-1486406146926) (skyline).
 
